@@ -1,5 +1,11 @@
 Feature: Movie Ticket Booking
 
+  Scenario: 25-year-old can book a seat when seats are available
+    Given a movie has 30 available seats
+    And a customer is 25 years old
+    When the customer books 1 tickets
+    Then the booking is successful
+
   Scenario: Successful booking reduces available seats
     Given a movie has 20 available seats
     And a customer is 25 years old

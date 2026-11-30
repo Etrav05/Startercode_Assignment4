@@ -1,6 +1,6 @@
-from movie_booking.movie import Movie
-from movie_booking.customer import Customer
-from movie_booking.booking_system import BookingSystem
+from src.movie_booking.movie import Movie
+from src.movie_booking.customer import Customer
+from src.movie_booking.booking_system import BookingSystem
 
 
 class BookingDriver:

@@ -1,2 +1,2 @@
 # Movie Ticket Booking System
-Starter repository for CSCN73010 Assignment 3.
+CSCN73010 Assignment 4 - packaged Python app with automated acceptance tests.
